@@ -1,0 +1,16 @@
+# Python environment
+kone-env/
+__pycache__/
+*.pyc
+
+# Robot Framework generated reports
+output.xml
+log.html
+report.html
+
+# Backup files
+*_backup.py
+*_backup.robot
+
+# Environment secrets
+.env
