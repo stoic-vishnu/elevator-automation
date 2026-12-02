@@ -53,10 +53,12 @@ pipeline {
                         exit 1
                     fi
 
-                    .venv/bin/robot \
-                        --outputdir results \
-                        --xunit results/robot-xunit.xml \
-                        elevator_automation.robot elevator_api.robot
+                    export PYTHONPATH="$WORKSPACE"
+
+		    .venv/bin/robot \
+			--outputdir results \
+			--xunit robot-xunit.xml \
+			elevator_automation.robot elevator_api.robot
                 '''
             }
         }
